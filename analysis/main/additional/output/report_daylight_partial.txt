@@ -1,0 +1,70 @@
+==============================================================================
+DAYLIGHT-DIRECTION TEST  (253 deg vs the other hue directions)
+==============================================================================
+
+One-sided bootstrap over observers, 10000 resamples,
+Bonferroni over five objects (alpha = 0.01).
+
+--- SD of the switching point by hue (C* units) ---
+   object          0      70     120     180     250     300
+   dress        8.08     8.18     6.44     9.65    14.28*    9.14 
+   shoe         8.54     8.40     8.97     7.76    10.00*    9.46 
+   plate        3.68     4.41     4.13     3.67     6.31*    6.57 
+   chair        4.05     4.55     4.58     6.25     5.37*    4.05 
+   control      2.45     2.28     2.14     2.17     2.87*    2.09 
+
+--- SD(253) - mean(other five) ---
+   object          d            95% CI         p
+   dress        5.99   [ +2.06, +9.32]    0.0017  *
+   shoe         1.37   [ -1.55, +4.38]    0.1930
+   plate        1.81   [ -0.54, +4.09]    0.0668
+   chair        0.67   [ -1.03, +2.33]    0.2250
+   control      0.65   [ -0.10, +1.31]    0.0423
+
+--- SD(253) - max(other five)  (reported in the paper) ---
+   object     runner-up       d            95% CI         p
+   dress          180deg    4.63   [ +0.77, +7.03]    0.0104
+   shoe           300deg    0.54   [ -2.82, +2.98]    0.4495
+   plate          300deg   -0.26   [ -3.85, +3.08]    0.5441
+   chair          180deg   -0.88   [ -3.96, +1.51]    0.7293
+   control          0deg    0.42   [ -0.65, +1.03]    0.2409
+
+   (* = p < 0.01, Bonferroni-corrected, one-sided)
+
+==============================================================================
+CORRELATIONS WITH THE CONTROL MIDPOINT PARTIALLED OUT
+==============================================================================
+
+(a) partial Spearman, removing each observer's CONTROL switching point
+    in the SAME hue direction
+(b) disattenuated for measurement noise using the signal fractions of reliability.py
+
+--- WITHIN HUE, ACROSS OBJECTS ---
+   mean rho in the paper (real objects)   = 0.298
+   recomputed  mean rho                   = 0.364
+   PARTIAL (control removed)              = 0.354
+   disattenuated for measurement noise    = 0.384
+   -> partialling out the control removes +0.010 of the correlation
+
+--- WITHIN OBJECT, ACROSS HUES ---
+   mean rho in the paper (real objects)   = 0.440
+   recomputed  mean rho                   = 0.440
+   PARTIAL (control removed)              = 0.426
+   disattenuated for measurement noise    = 0.464
+   -> partialling out the control removes +0.014 of the correlation
+
+--- within-object, by object ---
+   object         raw  partial   disatt
+   dress        0.527    0.524    0.542
+   shoe         0.560    0.573    0.574
+   plate        0.304    0.226    0.339
+   chair        0.343    0.341    0.374
+
+--- within-hue, by hue ---
+     hue      raw  partial   disatt
+       0    0.264    0.241    0.279
+      70    0.415    0.406    0.437
+     120    0.352    0.334    0.372
+     180    0.359    0.354    0.385
+     250    0.308    0.291    0.323
+     300    0.475    0.483    0.495

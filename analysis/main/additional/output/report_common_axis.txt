@@ -1,0 +1,43 @@
+============================================================================
+MEASURED Delta C* LOOKUP  and  COMMON TRANSLATION AXIS t
+============================================================================
+
+Reference white: u'=0.19731  v'=0.46379  Yn=207.5   (Appendix A: u'=0.19740 v'=0.46400 Yn=207.5)
+
+--- check against the Appendix A lighter-target table of the paper ---
+   hue   0  max|diff| = 0.12   mean|diff| = 0.07
+   hue  70  max|diff| = 0.24   mean|diff| = 0.19
+   hue 120  max|diff| = 0.17   mean|diff| = 0.11
+   hue 180  max|diff| = 0.12   mean|diff| = 0.07
+   hue 250  max|diff| = 0.21   mean|diff| = 0.16
+   hue 300  max|diff| = 0.15   mean|diff| = 0.12
+   OVERALL  max|diff| = 0.24  mean|diff| = 0.12 C* units
+   -> the Appendix A table is reproduced from the raw measurements
+
+--- baseline offsets at chroma shift 0 (C* units) ---
+     hue      c_L      c_D  contrast
+       0    14.17   -14.46     28.63
+      70    15.51   -15.59     31.11
+     120    15.38   -16.61     32.00
+     180    14.27   -15.49     29.76
+     250    16.21   -14.99     31.19
+     300    17.51   -14.61     32.12
+   mean target contrast = 30.80 C* units   (design value: 30)
+
+--- common translation axis t = (dC*_L + dC*_D)/2 ---
+     hue     -5     -4     -3     -2     -1      0      1      2      3      4      5
+       0  -24.9  -20.6  -15.7  -10.7   -5.5   -0.1    4.6    9.9   14.6   20.8   25.5
+      70  -26.4  -21.6  -15.0  -11.1   -4.6   -0.0    5.1   10.7   16.2   20.7   26.4
+     120  -26.6  -21.0  -15.6  -10.8   -6.0   -0.6    4.7    9.8   15.4   20.7   26.0
+     180  -25.2  -20.6  -15.1  -10.7   -5.8   -0.6    4.1    9.0   15.0   19.6   25.0
+     250  -26.2  -20.8  -15.2   -9.8   -4.9    0.6    6.2   12.1   17.0   22.0   27.4
+     300  -26.2  -20.2  -16.2   -9.0   -3.8    1.4    7.7   11.5   16.2   22.0   27.2
+
+   step size per chroma-shift level: 5.22 +- 0.62  (range 3.82-7.17) C* units
+   -> confirms the design: 1 shift level = 5 C* units of translation
+
+--- consistency of the two routes to t (t_L vs t_D) ---
+   t_from_lighter - t_from_darker : mean=+0.48 sd=0.83  max|d|=3.03 C* units
+   -> the two targets are yoked: a single scalar describes the stimulus,
+      so averaging the two boundary estimates is averaging two estimates
+      of the same quantity.

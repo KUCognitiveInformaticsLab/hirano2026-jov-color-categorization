@@ -1,0 +1,5 @@
+object,source,hue_deg,chroma_shift,C_target_lighter,C_target_darker,target_span,C_image_plo,C_image_phi,C_image_span,C_image_max,C_image_min,pct_range,note
+dress,original,253,,35.86,-12.47,48.33,-29.14,46.34,75.48,54.35,-34.65,1-99,sRGB_pipeline
+dress,quasi_original,253,2.0,28.4,-4.0,32.4,-15.69,31.51,47.2,36.82,-19.01,1-99,CS160_signed
+shoe,original,180,,26.19,1.83,24.36,-1.23,30.62,31.85,38.36,-13.39,1-99,sRGB_pipeline
+shoe,quasi_original,180,3.0,30.6,-0.4,31.0,-4.39,35.57,39.96,45.04,-18.81,1-99,CS160_signed

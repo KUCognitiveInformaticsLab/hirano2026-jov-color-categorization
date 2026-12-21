@@ -1,0 +1,6 @@
+mean over six hue axes (cells with <3 unclamped observers excluded from *_unc)
+dress    clamped obs=30.2%  SE_all=1.48 SD_all=9.30 ratio=6.3 | SE_unc=1.39 SD_unc=6.18 ratio_unc=4.4 (cells used 6/6, min n_unc=12) | ratio with SE/sqrt(2/3) : 5.1
+shoe     clamped obs=27.2%  SE_all=1.34 SD_all=8.86 ratio=6.6 | SE_unc=1.50 SD_unc=6.04 ratio_unc=4.0 (cells used 6/6, min n_unc=11) | ratio with SE/sqrt(2/3) : 5.4
+plate    clamped obs= 6.2%  SE_all=1.28 SD_all=4.80 ratio=3.7 | SE_unc=1.30 SD_unc=3.50 ratio_unc=2.7 (cells used 6/6, min n_unc=24) | ratio with SE/sqrt(2/3) : 3.1
+chair    clamped obs= 4.3%  SE_all=1.27 SD_all=4.81 ratio=3.8 | SE_unc=1.16 SD_unc=4.04 ratio_unc=3.5 (cells used 6/6, min n_unc=25) | ratio with SE/sqrt(2/3) : 3.1
+control  clamped obs= 0.0%  SE_all=1.08 SD_all=2.33 ratio=2.2 | SE_unc=1.08 SD_unc=2.33 ratio_unc=2.2 (cells used 6/6, min n_unc=27) | ratio with SE/sqrt(2/3) : 1.8

@@ -1,0 +1,5 @@
+study,background,count,n,proportion
+Lab,present,6,27,0.2222222222222222
+Online1,present,97,365,0.26575342465753427
+Online2 (raw),removed (black),290,368,0.7880434782608695
+Online2 (coded),removed (black),305,367,0.8310626702997275

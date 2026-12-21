@@ -1,0 +1,5 @@
+Shoe, 180 deg axis: achromatic boundary midpoints (C* units)
+pink-white  n=2  values=[25.1, 13.91]
+gray-turq.  n=25  mean=4.20  SD=6.68  median=2.42  range=[-4.12, 25.10]
+gray-turquoise observers above the lower pink-white value: 2
+gray-turquoise observers at/above the higher pink-white value: 1

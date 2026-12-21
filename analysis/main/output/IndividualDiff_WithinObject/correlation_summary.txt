@@ -1,0 +1,15 @@
+Correlation Within Object — Summary (CSP in ΔC* units)
+Averaging method: Fisher z-transform
+N subjects: 27
+
+   dress: mean r = 0.5266
+    shoe: mean r = 0.5596
+   plate: mean r = 0.3041
+   chair: mean r = 0.3434
+ control: mean r = -0.0308
+
+Real-object average: mean r = 0.4401
+
+Bootstrap (2000 resamples):
+  Real object: mean r = 0.4404, 95% CI = [0.2953, 0.5769]
+  Control: mean r = -0.0310, 95% CI = [-0.1245, 0.0954]

@@ -1,0 +1,9 @@
+Online1 (Appendix D)
+screen: {'normal': 365, 'atypical': 34, 'invalid_response': 1}; primary n = 365
+Dress darker-region chromatic (White-Gold type), % of primary sample: 0 deg 26.6, 90 deg 0.8, 180 deg 1.1, 270 deg 0.8
+category retention: Dress 44.5 %, Shoe 90.7 %
+rho(0 deg, rotated): dress 90 0.355 [0.264, 0.446] (invalid 0), dress 180 0.190 [0.085, 0.291] (invalid 0), dress 270 0.508 [0.430, 0.588] (invalid 0), shoe 90 0.335 [0.118, 0.533] (invalid 0), shoe 180 0.254 [0.157, 0.413] (invalid 298), shoe 270 0.500 [0.287, 0.671] (invalid 0)
+Dress 0 deg vs Shoe 0 deg: n = 362, rho = 0.1315, 95% CI [0.0123, 0.2415]
+Dress 90 deg, % choosing the opposing-chromatic option (Other on the rotated image kept in the denominator): original White-Gold: 87.6%; original Blue-Black: 49.7%
+Dress 180 deg, % choosing the opposing-chromatic option (Other on the rotated image kept in the denominator): original White-Gold: 74.2%; original Blue-Black: 64.5%
+Dress 270 deg, % choosing the opposing-chromatic option (Other on the rotated image kept in the denominator): original White-Gold: 82.5%; original Blue-Black: 27.9%

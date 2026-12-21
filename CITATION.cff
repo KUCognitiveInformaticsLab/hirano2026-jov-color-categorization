@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite the article below."
+license: [MIT, CC-BY-4.0]
+repository-code: "https://github.com/KUCognitiveInformaticsLab/hirano2026-jov-color-categorization"
+title: "Data and code for: Individual variation and within-observer consistency in surface color categorization across color axes and object types"
+authors:
+  - family-names: Hirano
+    given-names: Jin
+  - family-names: Sawayama
+    given-names: Masataka
+  - family-names: Miyoshi
+    given-names: Kiyofumi
+  - family-names: Nishida
+    given-names: "Shin'ya"
+preferred-citation:
+  type: article
+  title: "Individual variation and within-observer consistency in surface color categorization across color axes and object types"
+  authors:
+    - family-names: Hirano
+      given-names: Jin
+    - family-names: Sawayama
+      given-names: Masataka
+    - family-names: Miyoshi
+      given-names: Kiyofumi
+    - family-names: Nishida
+      given-names: "Shin'ya"
+  journal: "Journal of Vision"
+  status: in-press

@@ -1,0 +1,7 @@
+Online2 (Appendix D)
+screen: {'submitted': 400, 'passed (exact answer)': 366, 'passed (same digits in another format)': 2, 'primary sample': 368}
+original vs 253 deg (coded): rho = 0.3815 [0.2909, 0.4642], n = 320
+White-Gold type for the original image: Lab 22.2 % (6/27), Online1 26.6 % (97/365), Online2 (raw) 78.8 % (290/368), Online2 (coded) 83.1 % (305/367)
+White-Gold type across the six stimuli (raw, primary): 9.24 - 55.43 %
+coded n per image (primary): original 367, h000 368, h070 368, h120 368, h180 367, h250 368, h300 367
+cross-hue rho: 0.33 - 0.68, mean 0.473 [0.421, 0.524], n = 368 respondents, 358-367 per pair

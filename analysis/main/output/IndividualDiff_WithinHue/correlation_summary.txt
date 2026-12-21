@@ -1,0 +1,16 @@
+Correlation Within Hue — Summary (CSP in ΔC* units)
+Averaging method: Fisher z-transform
+N subjects: 27
+
+Hue   0: mean r = 0.2769
+Hue  70: mean r = 0.3156
+Hue 120: mean r = 0.3116
+Hue 180: mean r = 0.2844
+Hue 250: mean r = 0.2780
+Hue 300: mean r = 0.3206
+
+All-hue average: mean r = 0.2980
+
+Bootstrap (2000 resamples):
+  All-hue mean r = 0.3015
+  95% CI = [0.2019, 0.3989]

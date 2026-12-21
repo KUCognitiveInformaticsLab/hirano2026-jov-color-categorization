@@ -1,0 +1,39 @@
+========================================================================
+MONITOR FORWARD MODEL  (EIZO CS2740, measured with Konica Minolta CS-160)
+========================================================================
+
+Black level          X=0.50  Y=0.40  Z=0.80  cd/m2
+
+Per-channel gamma (log-log fit on black-subtracted luminance):
+   R: 2.2247
+   G: 2.2209
+   B: 2.2078
+
+Primaries at full output (black-subtracted):
+   ch          X        Y        Z        x        y   Y/Ysum
+   R      122.20    58.60     3.80   0.6620   0.3174   0.2797
+   G       39.20   136.10    14.00   0.2071   0.7190   0.6496
+   B       41.20    14.80   224.30   0.1470   0.0528   0.0706
+
+   Relative luminance of primaries  (this monitor vs standards)
+   measured : R=0.2797  G=0.6496  B=0.0706
+   sRGB     : R=0.2126  G=0.7152  B=0.0722
+   AdobeRGB : R=0.2974  G=0.6273  B=0.0753
+
+Additivity check (R+G+B vs measured white):
+   measured  X=201.10 Y=207.50 Z=243.50
+   predicted X=203.10 Y=209.90 Z=242.90
+   luminance error = +1.16 %
+   chromaticity error = 0.00121 du'v'
+
+Reference white (mean of R=G=B control patches, n=12):
+   X=49.83 Y=52.08 Z=59.85   u'=0.19724 v'=0.46382
+   (paper Appendix A: u'=0.19740 v'=0.46400 Yn=207.5)
+
+------------------------------------------------------------------------
+VALIDATION against 132 measured control patches
+------------------------------------------------------------------------
+   du'v'   mean=0.00797  median=0.00549  p95=0.02197  max=0.03160
+   dE*uv   mean=10.38     median=7.60     p95=28.59     max=35.62
+   lighter  n= 66  du'v' mean=0.00656  dE*uv mean=10.05
+   darker   n= 66  du'v' mean=0.00938  dE*uv mean=10.71

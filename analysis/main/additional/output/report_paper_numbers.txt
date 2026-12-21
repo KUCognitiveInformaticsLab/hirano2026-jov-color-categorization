@@ -1,0 +1,39 @@
+============================================================================
+NUMBERS QUOTED IN THE PAPER
+============================================================================
+
+### Participants
+   analysed N = 27   age 21.9 +- 2.4   (15 male, 12 female)
+   dress percept : BK=20, WG=6, BB=1   (WG = white-gold, BK = blue-black, BB = blue-brown)
+   shoe  percept : TG=25, WP=2   (TG = grey-turquoise, WP = pink-white)
+
+### Measured hue angles (SVD on the lighter-target control stimuli)
+   nominal -> measured (rounded, used in the text)
+       0 deg ->    0.07 deg  -> reported as   0 deg   (delta +0.07)
+      70 deg ->   71.70 deg  -> reported as  72 deg   (delta +1.70)
+     120 deg ->  119.36 deg  -> reported as 119 deg   (delta -0.64)
+     180 deg ->  180.19 deg  -> reported as 180 deg   (delta +0.19)
+     250 deg ->  252.66 deg  -> reported as 253 deg   (delta +2.66)
+     300 deg ->  299.18 deg  -> reported as 299 deg   (delta -0.82)
+
+### Dress 253 deg midpoints by reported color of the original photograph (Figure 9)
+   white-gold  n= 6  mean= 27.50  median= 27.50
+   blue-black  n=20  mean= 11.53  median= 12.75
+   Mann-Whitney U=12.0, p=0.0015, rank-biserial r=0.800   (paper: r = 0.80)
+   shoe 180: pink-white n=2 values=[25.1, 13.91];  grey-turquoise median=2.42
+
+### Correlation within the same hue axis, across objects
+   5 objects incl. control (paper: 0.298)        rho = 0.298   95% CI [0.203, 0.399]
+   4 real objects only (reported in the paper)   rho = 0.364   95% CI [0.251, 0.475]
+
+### Correlation within the same object, across hue axes
+   real objects, all hue pairs          rho = +0.440   95% CI [+0.294, +0.577]
+   real objects, opposing hue pairs     rho = +0.366   95% CI [+0.177, +0.538]
+   control, all hue pairs               rho = -0.031   95% CI [-0.133, +0.089]
+   control, opposing hue pairs          rho = -0.264   95% CI [-0.489, -0.004]
+   Dress 253 vs 180                     rho = +0.762   95% CI [+0.563, +0.870]
+
+### Appendix B  quasi-original Dress vs Shoe response scores
+   (paper: rho = 0.330, 95% CI [-0.071, 0.653])
+   -> recomputed by Stats_QuasiOriginal_DressShoe.py in the parent folder;
+      the response-score definition lives there, not in this script.

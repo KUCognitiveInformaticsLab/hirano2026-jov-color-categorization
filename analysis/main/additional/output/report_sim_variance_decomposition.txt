@@ -1,0 +1,22 @@
+====================================================================================================
+SIMULATION OF  SD_obs^2 = SD_true^2 + mean(SE_i^2)   (seed 42)
+====================================================================================================
+N_SUB=27, N_SIM=200, N_BOOT=300, 3 repeats x 11 levels (wide grid: 35 levels),
+M0=3.0, half separation ~ N(14.0,2.0), K0=1.0 per C* unit
+columns: mean over data sets of the realised SD of true midpoints, the observed SD,
+the estimated SD_true, bias of the estimate, root mean bootstrap SE^2, oracle
+(true) root mean error variance (first 20 data sets), and signal fractions.
+
+S0 wide grid, common slope                   true= 5.98 obs= 6.05 est_true= 6.00 (bias +0.02, sd 0.20) rootmeanSE2_boot=0.76 oracle=0.94 SF_true=0.978 SF_est=0.983
+S1 wide grid, heterogeneous slopes (sigma_logk=0.5) true= 5.88 obs= 5.98 est_true= 5.93 (bias +0.05, sd 0.19) rootmeanSE2_boot=0.81 oracle=0.98 SF_true=0.967 SF_est=0.981
+S1b wide grid, strongly heterogeneous (sigma_logk=1.0) true= 5.84 obs= 5.95 est_true= 5.86 (bias +0.02, sd 0.27) rootmeanSE2_boot=0.99 oracle=1.21 SF_true=0.968 SF_est=0.970
+S2 wide grid, slope shallower at extreme mu  true= 6.03 obs= 6.12 est_true= 6.04 (bias +0.02, sd 0.26) rootmeanSE2_boot=0.96 oracle=1.16 SF_true=0.974 SF_est=0.974
+S3a real grid, SD_true=2.3 (control-like)    true= 2.27 obs= 2.50 est_true= 2.36 (bias +0.09, sd 0.19) rootmeanSE2_boot=0.80 oracle=0.99 SF_true=0.837 SF_est=0.889
+S3b real grid, SD_true=4.8 (plate/chair-like) true= 4.81 obs= 4.91 est_true= 4.84 (bias +0.03, sd 0.20) rootmeanSE2_boot=0.80 oracle=0.99 SF_true=0.963 SF_est=0.972
+S3c real grid, SD_true=9.0 (Dress/Shoe-like) true= 9.07 obs= 9.03 est_true= 8.99 (bias -0.08, sd 0.22) rootmeanSE2_boot=0.80 oracle=1.00 SF_true=1.008 SF_est=0.991
+
+Reading guide
+  est_true ~ true      : the decomposition recovers SD_true.
+  root mean SE2_boot vs oracle : bias of the bootstrap error variance.
+  Heterogeneous slopes (S1, S1b, S2) change SE_i across observers but not
+  the validity of the decomposition, because only mean(SE_i^2) enters.

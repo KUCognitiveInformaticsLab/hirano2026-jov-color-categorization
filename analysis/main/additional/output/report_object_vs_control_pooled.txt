@@ -1,0 +1,7 @@
+ obje  sd_obj  sd_ctrl      d  ci_lo  ci_hi  p_two  sig
+dress  9.2963   2.3333 6.9629 5.0501 8.5624 0.0002 True
+ shoe  8.8555   2.3333 6.5221 4.7977 7.7101 0.0002 True
+plate  4.7951   2.3333 2.4617 1.1931 3.3944 0.0002 True
+chair  4.8079   2.3333 2.4745 1.4493 3.1971 0.0002 True
+
+alpha = .05/4 = 0.0125; significant: 4/4

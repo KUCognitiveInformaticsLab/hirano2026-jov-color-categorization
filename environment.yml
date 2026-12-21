@@ -1,0 +1,20 @@
+# Python environment used for the analyses in the paper.
+# Create with:  conda env create -f environment.yml
+name: color3afc
+channels:
+  - conda-forge
+dependencies:
+  - python=3.8
+  - numpy=1.22.1
+  - pandas=2.0.3
+  - scipy=1.7.3
+  - scikit-learn=1.3.0
+  - matplotlib=3.7.2
+  - seaborn=0.13.2
+  - openpyxl=3.1.5
+  - pillow=10.4.0
+  - pip
+  - pip:
+      - colour-science==0.4.1
+      - opencv-python==4.7.0.72
+# The experiment itself ran in PsychoPy 2021.2.3 (standalone), not in this environment.
