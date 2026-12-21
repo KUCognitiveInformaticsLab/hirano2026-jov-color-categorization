@@ -16,6 +16,16 @@ Contents:
 
 Stimulus images derived from third-party photographs are not included (see `docs/STIMULUS_PROVENANCE.md`).
 
+## Preregistrations and OSF
+
+| Study | Preregistration |
+|---|---|
+| Laboratory experiment | https://osf.io/tsnhr/ |
+| Online1 (Appendix D) | https://osf.io/h3n9e/ |
+| Online2 (Appendix D) | https://osf.io/c4fa6/ |
+
+A copy of this repository is archived in the OSF project https://osf.io/b4mqv/.
+
 ## Quick start
 
 ```bash
