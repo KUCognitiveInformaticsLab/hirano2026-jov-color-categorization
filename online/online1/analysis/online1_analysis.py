@@ -8,7 +8,7 @@ Outputs (analysis/output/):
     retention_summary.csv  mean category retention (share of rotations answered with the same category as 0 deg)
     correlations.csv       Spearman rho between the coded 0-deg response and each rotation, bootstrap 95 % CI
                            (2,000 resamples; invalid_bootstrap = resamples with an undefined correlation)
-    report.txt             the numbers quoted in the paper, including the Dress-Shoe correlation at 0 deg and the
+    report.txt             the numbers quoted in the paper, for the primary sample and for all 400 respondents, including the Dress-Shoe correlation at 0 deg and the
                            rotated-image choices of the original White-Gold and Blue-Black choosers
 
 Coding for correlations: -1 darker-region chromatic, 0 opposing chromatic, +1 lighter-region chromatic; Other dropped.
@@ -80,15 +80,23 @@ def main():
     corrs = pd.DataFrame(corrs)
     corrs.to_csv(OUT / "correlations.csv", index=False)
 
-    p = d[d.color_vision_label == "normal"]
-    lines = ["Online1 (Appendix D)", f"screen: {d.color_vision_label.value_counts().to_dict()}; primary n = {len(p)}"]
+    lines = ["Online1 (Appendix D)", f"screen: {d.color_vision_label.value_counts().to_dict()}"]
     counts = pd.DataFrame(frequencies)
-    wc = counts[(counts.subset == "Screen-passing") & (counts.coding == "recl") & (counts.object == "dress")]
-    lines.append("Dress darker-region chromatic (White-Gold type), % of primary sample: " +
+    for subset, p in subsets:
+        lines += report_lines(subset, p, counts, pd.DataFrame(summary), corrs)
+    (OUT / "report.txt").write_text("\n".join(lines) + "\n")
+    print("\n".join(lines))
+
+
+def report_lines(subset, p, counts, summary, corrs):
+    label = "primary sample (screen-passing)" if subset == "Screen-passing" else "all respondents"
+    lines = [f"--- {label}: n = {len(p)} ---"]
+    wc = counts[(counts.subset == subset) & (counts.coding == "recl") & (counts.object == "dress")]
+    lines.append("Dress darker-region chromatic (White-Gold type), % of the sample: " +
                  ", ".join(f"{r.angle} deg {100 * r.white_chromatic / len(p):.1f}" for _, r in wc.iterrows()))
-    ret = pd.DataFrame(summary).query("subset == 'Screen-passing' and coding == 'recl'").iloc[0]
+    ret = summary[(summary.subset == subset) & (summary.coding == "recl")].iloc[0]
     lines.append(f"category retention: Dress {100 * ret.dress:.1f} %, Shoe {100 * ret.shoe:.1f} %")
-    c = corrs[corrs.subset == "Screen-passing"]
+    c = corrs[corrs.subset == subset]
     lines.append("rho(0 deg, rotated): " + ", ".join(
         f"{r.object} {r.angle} {r.rho_reclassified:.3f} [{r.ci_low:.3f}, {r.ci_high:.3f}] (invalid {r.invalid_bootstrap})"
         for _, r in c.iterrows()))
@@ -111,8 +119,7 @@ def main():
                  for name, val in [("White-Gold", -1), ("Blue-Black", 1)]}
         lines.append(f"Dress {angle} deg, % choosing the opposing-chromatic option (Other on the rotated image kept "
                      f"in the denominator): " + "; ".join(f"original {k}: {v:.1f}%" for k, v in share.items()))
-    (OUT / "report.txt").write_text("\n".join(lines) + "\n")
-    print("\n".join(lines))
+    return lines
 
 
 if __name__ == "__main__":
