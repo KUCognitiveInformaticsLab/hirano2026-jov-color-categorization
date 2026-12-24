@@ -12,7 +12,7 @@ The Method section of the paper is the primary description. These notes give the
 | Hue axes of the original photographs | Dress `250`, Shoe `180` | Dress 253°, Shoe 180° |
 | Quasi-original stimuli | Dress `250`, `alpha = 10`; Shoe `180`, `alpha = 15` | Dress 253°, +2; Shoe 180°, +3 |
 
-**Measured hue angle.** This is the direction of the first singular vector of the (u\*, v\*) coordinates of the 11 lighter-target control patches of an axis (`Fig_MonitorGamut_PolarPlot.py`, Appendix A).
+**Measured hue angle.** This is the direction of the first singular vector of the (u\*, v\*) coordinates of the 22 control patches of an axis (11 chroma-shift levels, lighter and darker targets) (`Fig_MonitorGamut_PolarPlot.py`, Appendix A).
 
 ## 2. Stimulus axis
 

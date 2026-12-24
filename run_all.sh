@@ -54,9 +54,12 @@ run $A quasi_original_check.py images
 run $A figures_boundaries.py
 run $A figures_illustration.py
 run $A paper_numbers.py
+run $A registered_tests.py
 
 # 4. Online1 (Appendix D)
 run online/online1/analysis online1_analysis.py
+mv -f "$ROOT/logs/registered_tests.log" "$ROOT/logs/registered_tests_laboratory.log" 2>/dev/null
+run online/online1/analysis registered_tests.py
 if command -v pdfjam >/dev/null; then run online/online1/figures online1_figures.py
 else echo "SKIP  online1_figures.py  (needs pdfjam, part of TeX Live)"; fi
 

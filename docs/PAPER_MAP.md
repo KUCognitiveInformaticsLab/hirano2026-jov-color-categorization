@@ -60,4 +60,5 @@ Figures that combine several panels, and the stimulus illustrations, were assemb
 | Appendix B | Choice of the quasi-original stimuli | `add/quasi_original_check.py` (images) | `add/output/quasi_original_midpoint_error.csv` |
 | Appendix B | Dress–Shoe correlation at the quasi-original stimuli | `Stats_QuasiOriginal_DressShoe.py` | console (`logs/Stats_QuasiOriginal_DressShoe.log`) |
 | Appendix D, Online1 | Screening, response proportions, retention, correlations, Dress–Shoe correlation, choices of the original White-Gold / Blue-Black groups | `online/online1/analysis/online1_analysis.py` | `online/online1/analysis/output/report.txt` and CSV files |
+| (not in the paper) | Registered tests of the laboratory experiment and of Online1; see `docs/PREREGISTRATION_DEVIATIONS.md` | `add/registered_tests.py`; `online/online1/analysis/registered_tests.py` | `report_registered_tests.txt` in the `output/` folder of each script |
 | Appendix D, Online2 | Screening, response proportions, original vs 253°, Lab / Online1 / Online2 comparison, cross-hue correlations | `online/online2/analysis/online2_analysis.py` | `online/online2/analysis/output/report.txt` and CSV files |

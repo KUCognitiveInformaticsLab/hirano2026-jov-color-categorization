@@ -1,0 +1,30 @@
+Registered tests of Online1 (osf.io/h3n9e)
+alpha = .05 for H0; .0167 per rotation angle for the angle-wise tests, H1 and H2
+
+All respondents (registered sample), n = 400, coding: raw
+  H0  retention Shoe 0.799, Dress 0.430; difference 0.369 [0.317, 0.421], t(399) = 14.03, p < .0001, dz = 0.70; Wilcoxon p < .0001
+       90 deg: Shoe 0.757, Dress 0.422; McNemar chi2(1) = 78.3, p < .0001; H1 Shoe > .08 p < .0001; H2 Dress < .90 p < .0001
+      180 deg: Shoe 0.825, Dress 0.380; McNemar chi2(1) = 130.5, p < .0001; H1 Shoe > .08 p < .0001; H2 Dress < .90 p < .0001
+      270 deg: Shoe 0.815, Dress 0.487; McNemar chi2(1) = 89.4, p < .0001; H1 Shoe > .08 p < .0001; H2 Dress < .90 p < .0001
+  H3  (exploratory) phi, White-Gold Dress x White-Pink Shoe at 0 deg = 0.180, p = 0.0003
+
+All respondents (registered sample), n = 400, coding: recl
+  H0  retention Shoe 0.886, Dress 0.443; difference 0.443 [0.396, 0.489], t(399) = 18.70, p < .0001, dz = 0.94; Wilcoxon p < .0001
+       90 deg: Shoe 0.853, Dress 0.430; McNemar chi2(1) = 126.6, p < .0001; H1 Shoe > .08 p < .0001; H2 Dress < .90 p < .0001
+      180 deg: Shoe 0.905, Dress 0.385; McNemar chi2(1) = 184.7, p < .0001; H1 Shoe > .08 p < .0001; H2 Dress < .90 p < .0001
+      270 deg: Shoe 0.900, Dress 0.515; McNemar chi2(1) = 127.2, p < .0001; H1 Shoe > .08 p < .0001; H2 Dress < .90 p < .0001
+  H3  (exploratory) phi, White-Gold Dress x White-Pink Shoe at 0 deg = 0.180, p = 0.0003
+
+Screen-passing respondents (sample of the paper), n = 365, coding: raw
+  H0  retention Shoe 0.818, Dress 0.432; difference 0.386 [0.333, 0.440], t(364) = 14.20, p < .0001, dz = 0.74; Wilcoxon p < .0001
+       90 deg: Shoe 0.775, Dress 0.419; McNemar chi2(1) = 80.8, p < .0001; H1 Shoe > .08 p < .0001; H2 Dress < .90 p < .0001
+      180 deg: Shoe 0.844, Dress 0.384; McNemar chi2(1) = 129.1, p < .0001; H1 Shoe > .08 p < .0001; H2 Dress < .90 p < .0001
+      270 deg: Shoe 0.836, Dress 0.493; McNemar chi2(1) = 87.9, p < .0001; H1 Shoe > .08 p < .0001; H2 Dress < .90 p < .0001
+  H3  (exploratory) phi, White-Gold Dress x White-Pink Shoe at 0 deg = 0.205, p < .0001
+
+Screen-passing respondents (sample of the paper), n = 365, coding: recl
+  H0  retention Shoe 0.907, Dress 0.445; difference 0.462 [0.415, 0.510], t(364) = 19.12, p < .0001, dz = 1.00; Wilcoxon p < .0001
+       90 deg: Shoe 0.871, Dress 0.427; McNemar chi2(1) = 128.3, p < .0001; H1 Shoe > .08 p < .0001; H2 Dress < .90 p < .0001
+      180 deg: Shoe 0.926, Dress 0.386; McNemar chi2(1) = 182.1, p < .0001; H1 Shoe > .08 p < .0001; H2 Dress < .90 p < .0001
+      270 deg: Shoe 0.923, Dress 0.521; McNemar chi2(1) = 126.1, p < .0001; H1 Shoe > .08 p < .0001; H2 Dress < .90 p < .0001
+  H3  (exploratory) phi, White-Gold Dress x White-Pink Shoe at 0 deg = 0.205, p < .0001

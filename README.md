@@ -24,6 +24,8 @@ Stimulus images derived from third-party photographs are not included (see `docs
 | Online1 (Appendix D) | https://osf.io/h3n9e/ |
 | Online2 (Appendix D) | https://osf.io/c4fa6/ |
 
+Differences between the preregistrations and the paper, and the results of registered tests that the paper does not report, are listed in `docs/PREREGISTRATION_DEVIATIONS.md`.
+
 A copy of this repository is archived in the OSF project https://osf.io/b4mqv/.
 
 ## Quick start
@@ -68,6 +70,7 @@ bash run_all.sh python
 │   ├── DATA_DICTIONARY.md    data files and columns
 │   ├── PAPER_MAP.md          figure / table / number -> script -> output
 │   ├── METHODS_NOTES.md      conventions used in the code (hue labels, chroma-shift units, signs, clamping, seeds)
+│   ├── PREREGISTRATION_DEVIATIONS.md  differences between the preregistrations and the paper
 │   └── STIMULUS_PROVENANCE.md  source photographs and how to rebuild the stimuli
 ├── experiment/               PsychoPy experiment and condition files
 ├── stimuli/
